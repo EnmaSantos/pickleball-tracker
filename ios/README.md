@@ -18,6 +18,15 @@ cd ios/PickleballKit
 swift test
 ```
 
+### Testing on Windows
+
+Works with the swift.org Windows toolchain (`winget install Swift.Toolchain`)
+plus VS 2022 Build Tools providing the MSVC linker and Windows 11 SDK
+(`Microsoft.VisualStudio.2022.BuildTools` with `VC.Tools.x86.x64` and
+`Windows11SDK` components). Swift finds `link.exe` via PATH — add
+`...\VC\Tools\MSVC\<version>\bin\Hostx64\x64` to it. The installer sets
+`SDKROOT` for you.
+
 ## Xcode project (not yet created)
 
 The app targets must be created in Xcode on a Mac:
